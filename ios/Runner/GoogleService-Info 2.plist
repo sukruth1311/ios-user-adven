@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>104403552010-p5e3knb5gcf02fppk52hcpg78vn63tbl.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.104403552010-p5e3knb5gcf02fppk52hcpg78vn63tbl</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>104403552010-8ssfujt2th5qn1mqgk73mh3rjvced0i4.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyD2QS0jW0y5XMLGLY4tlsyU_Dt4RfbhloU</string>
+	<key>GCM_SENDER_ID</key>
+	<string>104403552010</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.adven.user</string>
+	<key>PROJECT_ID</key>
+	<string>adven-9689e</string>
+	<key>STORAGE_BUCKET</key>
+	<string>adven-9689e.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:104403552010:ios:26ffdb99c2c4e3d6dcdcf3</string>
+</dict>
+</plist>
